@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: watermeter-bot
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false          # set manually in Render dashboard
+      - key: APP_BASE_URL
+        sync: false          # e.g. https://watermeter-bot.onrender.com

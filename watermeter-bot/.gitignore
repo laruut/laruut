@@ -1,0 +1,4 @@
+user_profile.json
+__pycache__/
+*.pyc
+.env
